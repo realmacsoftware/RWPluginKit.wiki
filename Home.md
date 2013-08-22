@@ -2,12 +2,12 @@ RMPluginKit is the SDK used to build plugins for RapidWeaver. As we get closer t
 
 ## Documentation
 
-[[Sandboxing How-To Guide]]
-[[Reference]]
+- [[Sandboxing How-To Guide]]
+- [[Reference]]
 
 ## SDK Details
 
-[[SDK Roadmap]]
+- [[SDK Roadmap]]
 
 ## Looking for the Theme SDK?
 
