@@ -1,4 +1,4 @@
-# About The Sandbox
+## About The Sandbox
 Before you start down the road to sandboxing your plugin, we highly recommend that you make yourself comfortable and familiar with Apple’s own Sandbox Design Guide. It provides you with all the technical details regarding how the sandbox is implemented.
 
 This How-To guide assumes you are familiar with the Apple documentation, and you understand the information on the Reference page.
