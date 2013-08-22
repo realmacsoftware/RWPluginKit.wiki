@@ -20,4 +20,4 @@ Before making any further changes to your plugin, we’d recommend you audit you
 
 The areas above are ones which will, in our experience, need careful attention (and error handling).
 
-Any sandbox-unsafe calls will be logged to the Console by sandboxd with a stack trace (see “Debugging the Sandbox” Reference section). Whilst Apple’s own advice is that you can ignore any logged sandbox violations so long as they don’t cause a crash or affect the functionality of your app/plugin, we highly recommend that you eliminate anything that causes sandbox violations to be logged by your plugins.
+Any sandbox-unsafe calls will be logged to the Console by sandboxd with a stack trace (see [“Debugging the Sandbox”](https://github.com/realmacsoftware/RWPluginKit/wiki/Reference#debugging-the-sandbox)). Whilst Apple’s own advice is that you can ignore any logged sandbox violations so long as they don’t cause a crash or affect the functionality of your app/plugin, we highly recommend that you eliminate anything that causes sandbox violations to be logged by your plugins.
