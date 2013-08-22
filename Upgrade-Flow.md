@@ -11,4 +11,4 @@ When a user goes to export their project to RapidWeaver 6 format, RapidWeaver 5.
 
 So, what changes do you need to make to pass this preflight check?
 
-Sandbox Your Plugin
+[[Sandbox Your Plugin]]
