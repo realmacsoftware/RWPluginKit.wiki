@@ -13,8 +13,6 @@ Sandboxing means that RapidWeaver 5 and 6 documents cannot be interchanged (as t
 
 - [[Sandboxing How-To Guide]]
 - [[Reference]]
-- [[64-bit]]
-- [[Persistent File Access]]
 
 ## SDK Details
 
