@@ -11,7 +11,7 @@ RapidWeaver 5.4 will accompany RapidWeaver 6. Please ensure you are familiar wit
 - Exports .rw6 Documents on versions of OS X supported by RW6
 
 ### RapidWeaver 6
-- Sandboxed
+- Sandboxed (N.B. Both the Mac App Store **and** Direct versions will be sandboxed)
 - 64-bit only app
 - 64-bit RMKit
 - Opens & Saves .rw6 Documents
