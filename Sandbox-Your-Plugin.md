@@ -5,6 +5,7 @@ The Export to RW6 Preflight performs a check on your plugin’s PLIST. You will 
 You should also take this opportunity to add (or update) a string to your plugin’s `Info.plist` file for the `RWAddonSupportURLString` key. This web address **must** be included if you choose to list your plugin in the [RapidWeaver Addons](http://www.realmacsoftware.com/addons) area.
 
 If your plugin does NOT use or require persistent file access you’re basically done - however you should check for:
+
 - Absolute file paths
 - NSOpenPanel and NSSavePanels
 - Any private data access (that is, Address Book, Calendar or Location Services access)
