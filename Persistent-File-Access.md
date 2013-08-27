@@ -1,4 +1,4 @@
-# Persistent File Access
+## Persistent File Access
 
 If your plugin references files outside the RapidWeaver sandbox, you’ll need to make sure you support sandbox-safe file access - Security Scoped Bookmarks.
 
@@ -28,7 +28,7 @@ Note that RWAbstractPlugin now contains a convenience method to create the actua
 
 You should use this method anytime you need bookmark data in your plugin.
 
-###Exporting to RapidWeaver 6 in RapidWeaver 5.4
+### Exporting to RapidWeaver 6 in RapidWeaver 5.4
 
 Simply use the File menu -> Export to RapidWeaver 6 option to kick this off.
 
