@@ -25,17 +25,21 @@ As a result of being sandboxed, all RapidWeaver 6 resources (including the Prefe
 
 `~/Library/Containers/com.realmacsoftware.rapidweaver6/`
 
-Please be aware that you should not use this path in your code - this is simply for your reference in locating the sandbox in the Finder: instead, you should make use of the NSString method `stringByExpandingTildeInPath`. **Under no circumstances** should you use absolute paths.
+Please be aware that you **must not** use this path in your code - this is simply for your reference in locating the sandbox in the Finder: instead, you should make use of the NSString method `stringByExpandingTildeInPath`. **Under no circumstances** should you use absolute paths.
 
 As the sandbox gives the app the equivalent of a user home directory, the RapidWeaver App Support folder is located at:
 
 `~/Library/Containers/com.realmacsoftware.rapidweaver6/Data/Library/Application Support/`
 
-Again, however **you should not use this absolute path under any circumstances**.
+Reminder: **Under no circumstances** should you use absolute paths. This path is documented solely for your reference.
 
 ## Sandboxing Entitlements in RapidWeaver 6
 
-The following entitlements are the ones that we will be officially supporting in RapidWeaver 6. We may, at our discretion, include other entitlements (including temporary ones) however unless documented below any other entitlements should be treated a Private API that you cannot depend on, and you should not assume their presence when updating your plugins. The entitlements below are all set to YES in the RapidWeaver entitlements file and these are considered a documented part of the RapidWeaver Plugin SDK.
+The following entitlements are the ones that we will be officially supporting in RapidWeaver 6. Remember that your plugin will be running in the RapidWeaver process, and you are bound by the entitlements applied to RapidWeaver 6.
+
+We may, at our discretion, include other entitlements (including temporary ones) however unless documented below any other entitlements should be treated as a Private API that you cannot depend on, and you should not assume their presence when updating your plugins. In short: anything deemed “Private API” should **not** be used in your plugins.
+
+The entitlements below are all set to YES in the RapidWeaver entitlements file and are considered a Public API, and documented part of the RapidWeaver Plugin SDK.
 
 - Sandbox Enabled
 - Network: Allow Outgoing Connections
