@@ -13,4 +13,4 @@ If your plugin does NOT use or require persistent file access you’re basically
 
 If your plugin allows the user to enter file paths, you will need to prompt the user to re-allow access to that path via an NSOpenPanel, and store the necessary security-scoped bookmark to the document. If your file references files on disk (instead of copying into the document bundle) via either drag and drop, or an NSOpenPanel you will need to make some further changes to your document.
 
-[[Persistent File Access]]
+Next Step: [[64-bit]
