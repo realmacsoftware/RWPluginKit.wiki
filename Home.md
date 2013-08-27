@@ -5,7 +5,9 @@ There are two areas of particular importance in your adoption of the RapidWeaver
 - Sandboxing
 - RapidWeaver 6 being 64-bit only
 
-The documents in this wiki will provide you with details on how to move to RapidWeaver.
+The documents in this wiki will provide you with details on how to move to RapidWeaver 6.
+
+Sandboxing means that RapidWeaver 5 and 6 documents cannot be interchanged (as the OS X support in RapidWeaver 5 is too wide to offer persistent file access). We strongly advise developers to ensure that they move to RapidWeaver 6 (and RapidWeaver-6-only) plugins as quickly as possible.
 
 ## Documentation
 
