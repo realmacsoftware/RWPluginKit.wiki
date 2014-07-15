@@ -4,7 +4,7 @@ There are three areas of particular importance in your adoption of the RapidWeav
 
 - Sandboxing
 - RapidWeaver 6 being 64-bit only
-- RapidWeaver 6 has a new design, and a Plugin Icon Template PSD is included with the SDK. We recommend that you make your plugin fit in with RapidWeaver by using it - however it is not required that you use this design.
+- RapidWeaver 6 has a new design, and Plugin Icon Template PSDs are [included with the SDK](https://github.com/realmacsoftware/RWPluginKit/tree/master/Assets). We recommend that you make your plugin fit in with RapidWeaver by using it - however it is not required that you use this design.
 
 The documents in this wiki will provide you with details on how to move to RapidWeaver 6.
 
@@ -21,4 +21,4 @@ As the methods to offer sandbox-safe file access are not available across the ma
 
 ## Looking for the Theme SDK?
 
-Details of the changes to the RapidWeaver Plugin SDK are also [now available on Github](https://github.com/realmacsoftware/RWThemeKit/tree/6.0).
+Details of the changes to the RapidWeaver Plugin SDK are also [now available on Github](https://github.com/realmacsoftware/RWThemeKit/tree/master).
