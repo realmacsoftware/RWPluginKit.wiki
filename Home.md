@@ -8,7 +8,7 @@ There are three areas of particular importance in your adoption of the RapidWeav
 
 The documents in this wiki will provide you with details on how to move to RapidWeaver 6.
 
-Sandboxing means that RapidWeaver 5 and 6 documents cannot be interchanged (as the OS X support in RapidWeaver 5 is too wide to offer persistent file access). We strongly advise developers to ensure that they move to RapidWeaver 6 (and RapidWeaver-6-only) plugins as quickly as possible.
+As the methods to offer sandbox-safe file access are not available across the many versions of OS X supported by RapidWeaver 5, RapidWeaver 6 uses a new document format that is not backwards compatible. You can export from RapidWeaver 5 to RapidWeaver 6, but not _vice versa_. We strongly advise developers to ensure that they move to RapidWeaver 6 (and RapidWeaver-6-only) plugins as quickly as possible, and RapidWeaver 6’s `.rapidweaverplugin` extension for plugins means that only RapidWeaver 6 will open these plugin types.
 
 ## Documentation
 
