@@ -1,6 +1,8 @@
 ## Changes in your Plugin for the Sandbox
 
-The Export to RW6 Preflight performs a check on your plugin’s PLIST. You will need to add a BOOL to your plugin’s `Info.plist` file for the key `RWPluginSupportsSandbox` with the value set to YES.
+The “Export to RW6” Preflight in RapidWeaver 5.4 performs a check on your RapidWeaver 5 plugin’s PLIST. You will need to add a BOOL to your plugin’s `Info.plist` file for the key `RWPluginSupportsSandbox` with the value set to YES.
+
+> The `RWPluginSupportsSandbox` is not used in RapidWeaver 6 plugins, as any plugin that targets RapidWeaver 6 must be sandbox ready. It is only of use to plugins in RapidWeaver 5.4.
 
 You should also take this opportunity to add (or update) a string to your plugin’s `Info.plist` file for the `RWAddonSupportURLString` key, as well as a `RWAddonAuthor` string. This web address **must** be included if you choose to list your plugin in the [RapidWeaver Addons](http://www.realmacsoftware.com/addons) area. The RWAddonAuthor key will prevent your add-on from being shown as from an Unknown Developer within the RapidWeaver UI.
 
