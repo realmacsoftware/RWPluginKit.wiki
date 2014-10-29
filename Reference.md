@@ -1,3 +1,9 @@
+## Enable Verbose Logging for Plugin Updates
+
+RapidWeaver 6 includes plugin update checking to negate the need to include a copy of Sparkle. Optional plugin update logging can be enabled by entering the following in the Terminal.
+
+`defaults write com.realmacsoftware.rapidweaver6 RWVerboseAddonUpdateChecking YES`
+
 ## Sandbox Reference Guide
 
 RapidWeaver 5.4 will accompany RapidWeaver 6. Please ensure you are familiar with the differences between RapidWeaver 5.4 and 6.0.
