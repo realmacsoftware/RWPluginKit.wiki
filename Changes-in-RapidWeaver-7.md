@@ -21,3 +21,10 @@ NSInteger allowedNumberOfPages = 3;
     return YES;
 }
 ```
+
+## Providing a different icon for the "Add Page" menu
+
+Now that RapidWeaver 7 has a dark sidebar, you might like to provide a different icon for RapidWeaver 7's "Add Page" menu. To do it, simply add an icon file to your plugin named the same as your existing `RWPluginIconSmall` icon, but append `_addmenu` to the end of the filename:
+
+- `plugin.png` -> `plugin_addmenu.png`
+- `plugin@2x.png` -> `plugin_addmenu@2x.png`
