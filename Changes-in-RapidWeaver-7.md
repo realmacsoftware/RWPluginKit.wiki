@@ -36,3 +36,17 @@ Now that RapidWeaver 7 has a dark sidebar, you might like to provide a different
 
 - `plugin.png` -> `plugin_addmenu.png`
 - `plugin@2x.png` -> `plugin_addmenu@2x.png`
+
+## Handling migrations
+
+In RapidWeaver 7 it is possible to change where your addons are stored. If the user changes this location and chooses to move any existing addons in the process, your plugin will be notified:
+
+``` objc
++ (void) willMigrateAddonLocation
+{
+	// If you'd like to be notified if the user migrates their addon folder to a new location,
+	// implement this method and do any necessary work before returning
+}
+```
+
+Please note: if the user decides _not_ to move existing addons then you will not be notified of a change in location.
