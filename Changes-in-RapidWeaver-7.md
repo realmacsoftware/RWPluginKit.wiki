@@ -20,6 +20,12 @@ NSInteger allowedNumberOfPages = 3;
     currentNumberOfPages++;
     return YES;
 }
+
+- (void)dealloc
+{
+    currentNumberOfPages--;
+    [super dealloc];
+}
 ```
 
 ## Providing a different icon for the "Add Page" menu
