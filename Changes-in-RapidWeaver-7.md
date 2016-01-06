@@ -28,6 +28,8 @@ NSInteger allowedNumberOfPages = 3;
 }
 ```
 
+You will also want to take care to ensure this functionality works as expected when a document is loaded from disk (since in the example above, the counter will be reset to 0 but may already have 3 pages).
+
 ## Providing a different icon for the "Add Page" menu
 
 Now that RapidWeaver 7 has a dark sidebar, you might like to provide a different icon for RapidWeaver 7's "Add Page" menu. To do it, simply add an icon file to your plugin named the same as your existing `RWPluginIconSmall` icon, but append `_addmenu` to the end of the filename:
