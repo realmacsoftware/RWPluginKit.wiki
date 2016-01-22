@@ -50,3 +50,7 @@ In RapidWeaver 7 it is possible to change where your addons are stored. If the u
 ```
 
 Please note: if the user decides _not_ to move existing addons then you will not be notified of a change in location.
+
+## Memory Management
+
+As of RapidWeaver 7 Public Beta 1, RapidWeaver will no longer call `-unloadPluginOnDocumentClose`, as we have improved the memory footprint of RapidWeaver. If you were previously using `-unloadPluginOnDocumentClose` to do any teardown, you should move that teardown to `-dealloc`, as we’ve fixed the issue that blocked `dealloc` from being called.
