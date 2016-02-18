@@ -4,31 +4,24 @@
 
 In RapidWeaver 7, we're allowing you to decide if a new page can be created using your plugin. You could use this to provide different pricing tiers for example (more pages for more $$$), or to ensure that only one instance of your plugin ever exists in a project.
 
-To do this, implement the `+canCreateNewPage:` method and return either YES or NO. If you return NO, you are expected to populate the error reference with a reason why the page creation was denied.
+To do this, implement the `+canCreateNewPage:currentPages:` method and return either YES or NO. If you return NO, you are expected to populate the error reference with a reason why the page creation was denied.
 
 For example, to limit the number of instances of your plugin in a project to three you might do something like this:
 
 ```objc
-NSInteger currentNumberOfPages = 0;
-NSInteger allowedNumberOfPages = 3;
-+ (BOOL)canCreateNewPage:(NSError **)errorRef
-{
-    if (currentNumberOfPages == allowedNumberOfPages){
-        *errorRef = [NSError errorWithDomain:[[NSBundle bundleForClass:[self class]] bundleIdentifier] code:0 userInfo:@{NSLocalizedDescriptionKey : @"Some error message here"}];
-        return NO;
-    }
-    currentNumberOfPages++;
-    return YES;
-}
+static NSUInteger allowedNumberOfPages = 3;
 
-- (void)dealloc
++ (BOOL)canCreateNewPage:(NSError **)errorRef currentPages:(NSArray *)currentPages
 {
-    currentNumberOfPages--;
-    [super dealloc];
+	if ([currentPages count] == allowedNumberOfPages){
+		*errorRef = [NSError errorWithDomain:[[NSBundle bundleForClass:[self class]] bundleIdentifier] code:0 userInfo:@{NSLocalizedDescriptionKey : @"Some error message here"}];
+		return NO;
+	}
+	return YES;
 }
 ```
 
-You will also want to take care to ensure this functionality works as expected when a document is loaded from disk (since in the example above, the counter will be reset to 0 but may already have 3 pages).
+The `currentPages` array will contain only the pages in the current document that use your plugin.
 
 ## Providing a different icon for the "Add Page" menu
 
