@@ -1,1 +1,1 @@
-The RapidWeaver plugin SDK Documentation has moved: http://support.realmacsoftware.com/collection/10-sdk-documentation
+The RapidWeaver plugin SDK Documentation has moved: https://realmacsoftware.kayako.com/section/12-developer-documentation
